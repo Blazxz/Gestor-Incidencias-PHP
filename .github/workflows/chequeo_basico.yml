@@ -1,4 +1,4 @@
-name: Comprobación de sintaxis en archivos con extension .php
+name: Comprobación de sintaxis en archivos con extensión .php
 
 'on':
   push:
