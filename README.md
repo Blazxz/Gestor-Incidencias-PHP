@@ -38,6 +38,13 @@
 
 </div>
 
+<div>
+  
+# Introducción
+En este repositorio, se mencionará la creación de un gestor de incidencias con PHP, MySQL y Apache en un entorno de desarrollo LAMP.
+
+</div>
+
 # 3D-SPECTRUM
 Mini-Proyecto PHP + PDO + Seguridad
 
