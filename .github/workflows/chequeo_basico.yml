@@ -25,4 +25,4 @@ jobs:
           coverage: none
 
       - name: Comprobar sintaxis PHP
-        run: find proyecto -type f -name "*.php" -exec php -l {} \;
+        run: find Proyecto -type f -name "*.php" -exec php -l {} \;
