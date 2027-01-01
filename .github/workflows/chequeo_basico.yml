@@ -9,7 +9,7 @@ name: Comprobación de sintaxis en archivos con extensión .php
       - "**"
 
 jobs:
-  lint:
+  chequeo-automatico:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar codigo
