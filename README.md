@@ -42,6 +42,9 @@
 
 </div>
 
+# 3D-SPECTRUM
+Mini-Proyecto PHP + PDO + Seguridad
+
 <div>
   
 # Introducción
@@ -49,8 +52,6 @@ En este repositorio, se mencionará la creación de un gestor de incidencias con
 
 </div>
 
-# 3D-SPECTRUM
-Mini-Proyecto PHP + PDO + Seguridad
 
 ## Índice de contenido
 
