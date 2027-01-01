@@ -1,12 +1,12 @@
 <div>
 
-<img src="https://github.com/Blazxz/Gestor-Incidencias/blob/Proyecto/Imagenes/LOGOS/Logo_github.png?raw=true" alt="Logo-GitHub" width="4%">
-<img src="https://github.com/Blazxz/Gestor-Incidencias/blob/Proyecto/Imagenes/LOGOS/Logo-Apache.jpg?raw=true" alt="Logo-Windows" width="4%">
-<img src="https://github.com/Blazxz/Gestor-Incidencias/blob/Proyecto/Imagenes/LOGOS/Logo-PHP.png?raw=true" alt="Logo-PHP" width="4.5%">
-<img src="https://github.com/Blazxz/Gestor-Incidencias/blob/Proyecto/Imagenes/LOGOS/Logo-mysql.png?raw=true" alt="Logo-MySQL" width="4%">
-<img src="https://github.com/Blazxz/Gestor-Incidencias/blob/Proyecto/Imagenes/LOGOS/Logo-Vmware.png?raw=true" alt="Logo-VMware" width="4%">
-<img src="https://github.com/Blazxz/Gestor-Incidencias/blob/Proyecto/Imagenes/LOGOS/Logo-Linux.png?raw=true" alt="Logo-Linux" width="5%">
-<img src="https://github.com/Blazxz/Gestor-Incidencias/blob/Proyecto/Imagenes/LOGOS/Logo-Windows.png?raw=true" alt="Logo-Windows" width="4%">
+<img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo_github.png?raw=true" alt="Logo-GitHub" width="4%">
+<img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-Apache.jpg?raw=true" alt="Logo-Windows" width="4%">
+<img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-PHP.png?raw=true" alt="Logo-PHP" width="4.5%">
+<img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-mysql.png?raw=true" alt="Logo-MySQL" width="4%">
+<img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-Vmware.png?raw=true" alt="Logo-VMware" width="4%">
+<img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-Linux.png?raw=true" alt="Logo-Linux" width="5%">
+<img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-Windows.png?raw=true" alt="Logo-Windows" width="4%">
 
 </div>
 
@@ -52,7 +52,7 @@ Mini-Proyecto PHP + PDO + Seguridad
 
 | Hito | Apartado | Qué encontrarás aquí |
 | :---: | :---: | :---: |
-| `01` | [Introducción](https://github.com/Blazxz/Gestor-Incidencias/wiki/README:-INTRODUCI%C3%93N) | Introducción al proyecto |
+| `01` | [Introducción](https://github.com/Blazxz/Gestor-Incidencias-PHP/wiki/README:-INTRODUCI%C3%93N) | Introducción al proyecto |
 | `02` | [Objetivo general del proyecto](Objetivo-general-del-proyecto) | Objetivo principal del trabajo |
 | `03` | [Temática del proyecto](Temática-del-proyecto) | Tema central y alcance |
 | `04` | [Esquema del proyecto](Esquema-del-proyecto) | Estructura general |
