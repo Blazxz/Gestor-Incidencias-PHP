@@ -1,4 +1,9 @@
 <div>
+  
+# Mini-Proyecto PHP + PDO + Seguridad
+</div>
+
+<div>
 
 <img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo_github.png?raw=true" alt="Logo-GitHub" width="4%">
 <img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-Apache.jpg?raw=true" alt="Logo-Windows" width="4%">
@@ -9,8 +14,7 @@
 <img src="https://github.com/Blazxz/Gestor-Incidencias-PHP/blob/Proyecto/Imagenes/LOGOS/Logo-Windows.png?raw=true" alt="Logo-Windows" width="4%">
 
 </div>
-
-
+  <hr>
 <div align="center">
 
 ![Portada](https://raw.githubusercontent.com/Blazxz/Gestor-Incidencias-PHP/Proyecto/Imagenes/Portadas/Portada-README.jpeg)
