@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![Portada](https://raw.githubusercontent.com/Blazxz/Gestor-Incidencias/Proyecto/Imagenes/Portadas/Portada-README.jpeg)
+![Portada](https://raw.githubusercontent.com/Blazxz/Gestor-Incidencias-PHP/Proyecto/Imagenes/Portadas/Portada-README.jpeg)
 
 </div>
 
