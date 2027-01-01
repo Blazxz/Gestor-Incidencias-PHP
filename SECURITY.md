@@ -2,7 +2,7 @@
 
 ## Versiones soportadas
 
-Versiones que están dotadas de seguridad actualemnte.
+Versiones que están dotadas de seguridad actualmente.
 
 | Version | Supported          |
 | ------- | ------------------ |
